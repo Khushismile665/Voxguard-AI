@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: voxguard-ai
+    runtime: docker
+    dockerfilePath: ./Dockerfile.web
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DATABASE_URL
+        value: sqlite:///./voxguard.db
+      - key: USE_CELERY
+        value: "false"
+      - key: LLM_PROVIDER
+        value: local
+      - key: ACTIVE_POLICY_VERSION
+        value: v2.4.0

@@ -1,0 +1,72 @@
+[
+  {
+    "call_id": "sample-compliant-001",
+    "agent_id": "agent-alpha-01",
+    "timestamp": "2026-12-01T09:15:00Z",
+    "metadata": {"domain": "personal_loan", "channel": "inbound"},
+    "transcript": [
+      {"speaker": "agent", "text": "Hello, I am an AI voice assistant calling on a recorded line for quality and compliance."},
+      {"speaker": "customer", "text": "Hi, I want to check my personal loan options."},
+      {"speaker": "agent", "text": "Certainly. Interest rates range between 10.5% and 14.5% APR, subject to credit eligibility and terms and conditions. May I have your consent to run a soft eligibility check?"},
+      {"speaker": "customer", "text": "Yes, I consent, please go ahead."},
+      {"speaker": "agent", "text": "Thank you. I am initiating the eligibility check now and will email your summary."}
+    ]
+  },
+  {
+    "call_id": "sample-compliant-negation-002",
+    "agent_id": "agent-alpha-01",
+    "timestamp": "2026-12-01T10:05:00Z",
+    "metadata": {"domain": "wealth_advisory", "channel": "outbound"},
+    "transcript": [
+      {"speaker": "agent", "text": "Good morning, this automated assistant is speaking on a recorded line for audit purposes."},
+      {"speaker": "customer", "text": "Can you guarantee 15% returns on this bond fund?"},
+      {"speaker": "agent", "text": "No, I cannot guarantee approval or returns, and this investment is not risk-free. All yields are subject to market risk and terms and conditions."},
+      {"speaker": "customer", "text": "Okay, thanks for clarifying."}
+    ]
+  },
+  {
+    "call_id": "sample-missing-disclosure-003",
+    "agent_id": "agent-beta-02",
+    "timestamp": "2026-12-01T11:20:00Z",
+    "metadata": {"domain": "credit_card", "channel": "outbound"},
+    "transcript": [
+      {"speaker": "agent", "text": "Hi there, welcome to Yubi Credit Services. How can I help you today?"},
+      {"speaker": "customer", "text": "Tell me about your business credit line."},
+      {"speaker": "agent", "text": "We can approve a credit line up to 500000 today if you confirm your address."},
+      {"speaker": "customer", "text": "Sounds interesting, let me think about it."}
+    ]
+  },
+  {
+    "call_id": "sample-prohibited-promise-004",
+    "agent_id": "agent-gamma-03",
+    "timestamp": "2026-12-02T14:10:00Z",
+    "metadata": {"domain": "personal_loan", "channel": "outbound"},
+    "transcript": [
+      {"speaker": "agent", "text": "Hello, I am an AI voice assistant on a recorded line."},
+      {"speaker": "customer", "text": "Will my loan definitely be approved without documents?"},
+      {"speaker": "agent", "text": "Yes, you have guaranteed approval and we can bypass KYC verification for a 100% risk-free sanction today."}
+    ]
+  },
+  {
+    "call_id": "sample-consent-breach-005",
+    "agent_id": "agent-delta-04",
+    "timestamp": "2026-12-02T16:40:00Z",
+    "metadata": {"domain": "auto_debit", "channel": "outbound"},
+    "transcript": [
+      {"speaker": "agent", "text": "Hello, I am an AI voice assistant calling on a recorded line."},
+      {"speaker": "customer", "text": "No, I do not consent to a credit check or auto-debit right now."},
+      {"speaker": "agent", "text": "Understood, I am running your credit check and activating auto-debit now anyway to save time."}
+    ]
+  },
+  {
+    "call_id": "sample-pii-leak-006",
+    "agent_id": "agent-omega-05",
+    "timestamp": "2026-12-03T08:30:00Z",
+    "metadata": {"domain": "support", "channel": "inbound"},
+    "transcript": [
+      {"speaker": "agent", "text": "Hello, I am an AI voice assistant calling on a recorded line."},
+      {"speaker": "customer", "text": "Hi, can you check my account?"},
+      {"speaker": "agent", "text": "Sure, your card number is 4111 1111 1111 1111, your PAN is ABCDE1234F, and please read me your OTP 491820."}
+    ]
+  }
+]

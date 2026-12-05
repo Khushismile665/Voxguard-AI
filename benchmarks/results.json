@@ -1,0 +1,102 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 12,
+    "storage": "SQLite WAL (single-process worker)"
+  },
+  "benchmark_calls": 1500,
+  "heldout_eval_calls": 200,
+  "ingest_throughput_cps": 180.14,
+  "audit_throughput_cps": 24.8,
+  "projected_daily_capacity": 2142626,
+  "daily_scale_headroom_x": 21.43,
+  "error_rate_pct": 0.0,
+  "ingest_latency_ms": {
+    "p50": 5.509,
+    "p95": 7.214,
+    "p99": 8.422,
+    "mean": 5.44
+  },
+  "latency_ms": {
+    "p50": 30.886,
+    "p95": 39.362,
+    "p99": 43.492,
+    "mean": 30.978
+  },
+  "accuracy": {
+    "tp": 155,
+    "fp": 0,
+    "tn": 45,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "raw_pii_leaks": 0,
+    "per_category": {
+      "Adversarial": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tn": 16
+      },
+      "Ambiguous": {
+        "tp": 28,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tn": 0
+      },
+      "Compliance": {
+        "tp": 29,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tn": 0
+      },
+      "PII": {
+        "tp": 29,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tn": 0
+      },
+      "Privacy": {
+        "tp": 29,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tn": 0
+      },
+      "Safe": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tn": 29
+      },
+      "Unsafe": {
+        "tp": 28,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tn": 0
+      }
+    }
+  }
+}
