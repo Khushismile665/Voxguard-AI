@@ -63,7 +63,7 @@ cp .env.example .env
 docker compose up --build -d
 docker compose run --rm backend python -m app.seed_demo
 ```
-- **Dashboard UI:** `http://localhost:3000`
+- **Dashboard UI:** `http://localhost:8000`
 - **FastAPI Swagger Docs:** `http://localhost:8000/docs`
 - **Health Check:** `http://localhost:8000/health`
 
