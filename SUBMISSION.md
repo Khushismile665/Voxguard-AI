@@ -2,7 +2,7 @@
 **Candidate Name:** Khushi Singh  
 **Institution & Roll Identifier:** Vellore Institute of Technology, Bhopal | 23BCE11838  
 **GitHub Repository Link:** https://github.com/Khushismile665/Voxguard-AI  
-**Target Commit Hash:** d6121203e612920b41ff9a907daf9ae402f8af83  
+**Target Commit Hash:** de8f9d302928d5dcd5a74bc1d2fa28faf6928e8c  
 
 ---
 
